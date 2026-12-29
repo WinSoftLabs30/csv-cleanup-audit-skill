@@ -1,6 +1,6 @@
 ---
 name: CSV & Excel Cleanup Audit (Manual Edition)
-description: Audit and clean a messy CSV or TSV by hand: 0-100 score, a fix per finding, change-log report. For Excel-exported files with duplicates, mixed dates/numbers, whitespace, placeholders, bad emails/phones, ragged rows.
+description: 'Audit and clean a messy CSV or TSV by hand: 0-100 score, a fix per finding, change-log report. For Excel-exported files with duplicates, mixed dates/numbers, whitespace, placeholders, bad emails/phones, ragged rows.'
 ---
 
 # CSV & Excel Cleanup Audit — Manual Edition
