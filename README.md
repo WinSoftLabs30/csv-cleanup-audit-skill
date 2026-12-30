@@ -86,7 +86,7 @@ blanks, bad emails or phones, ragged rows, odd tokens).
 
 Same rules and report shape. Start free; upgrade for repeatable machine output and a safe writer.
 
-Paid edition on Agensi: [CSV & Excel Cleanup Audit](https://www.agensi.io/skills/csv-excel-cleanup-audit-clean-data-change-log).
+Paid edition on Agensi: [CSV & Excel Cleanup Audit](https://www.agensi.io/skills/messy-csv-excel-cleanup-clean-copy-change-log).
 
 ## Honest limits
 
